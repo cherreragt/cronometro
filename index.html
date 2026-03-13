@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cronómetro de Competidores</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Cronómetro de Competidores</h1>
+      <p>Registro de tiempos de llegada y diferencia con el primer competidor.</p>
+    </header>
+
+    <section class="card timer-card">
+      <h2>Cronómetro</h2>
+      <div id="display" class="display">00:00:00.000</div>
+
+      <div class="buttons">
+        <button id="startBtn">Iniciar</button>
+        <button id="stopBtn">Detener</button>
+        <button id="resetBtn">Reiniciar</button>
+      </div>
+    </section>
+
+    <section class="card register-card">
+      <h2>Registrar competidor</h2>
+      <div class="form-group">
+        <input type="text" id="competitorName" placeholder="Nombre del competidor" />
+        <button id="registerBtn">Registrar llegada</button>
+      </div>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="card results-card">
+      <h2>Resultados</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Competidor</th>
+              <th>Tiempo</th>
+              <th>Diferencia con el primero</th>
+            </tr>
+          </thead>
+          <tbody id="resultsBody">
+            <tr>
+              <td colspan="4" class="empty">No hay competidores registrados aún.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
